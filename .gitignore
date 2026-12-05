@@ -1,0 +1,4 @@
+build/
+*.o
+*.skel.h
+*.svg.tmp
